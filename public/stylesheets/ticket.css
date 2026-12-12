@@ -37,6 +37,16 @@
     border-color: #000 !important;
     -webkit-text-stroke: 0.25px #000;
   }
+  #outDimention #outPut1 .ticket-line > div,
+  #outDimention #outPut1 .ticket-total,
+  #outDimention #outPut1 [name="chanceCount"],
+  #outDimention #outPut1 [name="billeteCount"] {
+    font-weight: 700;
+    -webkit-text-stroke-width: 0.9px;
+  }
+  #outDimention #outPut1 .ticket-number {
+    -webkit-text-stroke-width: 1.2px;
+  }
   #outDimention #outPut1 img { filter: brightness(0); }
   #outDimention #outPut1 .row { break-inside: avoid; }
   /* Smaller on paper; keep the original QR bitmap and its quiet zone. */

@@ -65,7 +65,7 @@ const chanceOutput = function () {
     inOrder.forEach(element => {
       let dyn = [
       '<div class="row mx-0 ticket-line">',
-        '<div class="col-3 px-0 text-center">*'+element.number+'*</div>',
+        '<div class="col-3 px-0 text-center">*<strong class="ticket-number">'+element.number+'</strong>*</div>',
         '<div class="col-3 px-0 text-center">'+element.qty+'</div>',
         '<div class="col-3 px-0 text-center">'+(Math.round(element.price * 100) / 100).toFixed(2)+'</div>',
         '<div class="col-3 px-0 text-center">'+(Math.round(element.total * 100) / 100).toFixed(2)+'</div>',
@@ -86,7 +86,7 @@ const chanceOutput = function () {
       '<img src="/images/ticket-seven.svg" alt="Ticket siete" style="width: 50px;position: absolute;margin-left: 10px;margin-top: 5px;">',
       '<p name="outputTitle" id="outTitle" class="text-center mb-0">'+globalChance.person+'</p>',
       '<p name="outputId" id="outId" class="text-center">'+bag.id()+'</p>',
-        '<div class="row mx-0 border print-style border-left-0 border-right-0 border-bottom-0">',
+        '<div class="row mx-0 border print-style border-left-0 border-right-0 border-bottom-0 ticket-line">',
           '<div class="col-3 px-0 text-center">CF</div>',
           '<div class="col-3 px-0 text-center">CANT.</div>',
           '<div class="col-3 px-0 text-center">P.U</div>',
@@ -128,7 +128,7 @@ const chanceOutput = function () {
       totalRegistro = element.CANTIDAD * element.PRECIO
       let dyn = [
       '<div class="row mx-0 ticket-line">',
-        '<div class="col-3 px-0 text-center">*'+element.NUMERO+'*</div>',
+        '<div class="col-3 px-0 text-center">*<strong class="ticket-number">'+element.NUMERO+'</strong>*</div>',
         '<div class="col-3 px-0 text-center">'+element.CANTIDAD+'</div>',
         '<div class="col-3 px-0 text-center">'+(Math.round(element.PRECIO * 100) / 100).toFixed(2)+'</div>',
         '<div class="col-3 px-0 text-center">'+(Math.round(totalRegistro * 100) / 100).toFixed(2)+'</div>',
